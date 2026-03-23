@@ -24,7 +24,7 @@ def update_givens(h, oldR=None, oldQ=np.eye(1), i=0):
 	"""
 	Update Gives rotation matrix, given previous R and Q
 
-	Uses block mat-mult to avoid re-computing too much, goes reallocate memory however
+	Uses block mat-mult to avoid re-computing too much, does reallocate memory however
 	(block_diag)
 	"""
 	# pad saved Q out to the new size
